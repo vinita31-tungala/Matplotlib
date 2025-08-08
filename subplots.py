@@ -1,0 +1,20 @@
+import matplotlib.pyplot as plt
+x=[1,2,3,4]
+y1=[10,20,30,40]
+y2=[30,25,20,10]
+y3=[5,15,25,35]
+y4=[40,30,20,10]
+plt.subplot(4,2,1)
+plt.plot(x,y1)
+plt.title("FirstPlot")
+plt.subplot(4,2,2)
+plt.plot(x,y2)
+plt.title("SecondPlot")
+plt.subplot(4,2,3)
+plt.plot(x,y3)
+plt.title("ThirdPlot")
+plt.subplot(4,2,4)
+plt.plot(x,y4)
+plt.title("FourthPlot")
+plt.tight_layout()
+plt.show()

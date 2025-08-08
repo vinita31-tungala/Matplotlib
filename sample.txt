@@ -1,0 +1,16 @@
+plot() - keywords
+color - linecolor - 'red'/#ccc000
+linestyle-line type- '-','--',':','.','.-.'-.-'
+linewidth-thickness of the line-2,3.5,4
+marker-symbol-'o','s','^'
+marker size-6,8,9,10
+marker color-'yellow'
+marker edge color-'black'
+label=legend-line1,line5
+
+
+plt.title() - plot title(heading)
+plt.xlabel(),ylabel axis label
+plt.grid()-background
+plt.legend()-menu
+plt.figure()
